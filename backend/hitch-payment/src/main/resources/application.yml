@@ -1,0 +1,6 @@
+wxpay:
+  appid: ${WXPAY_APPID:your-wxpay-appid}
+  mchid: ${WXPAY_MCHID:your-wxpay-mchid}
+  key: ${WXPAY_KEY:your-wxpay-key}
+  notifyUrl: @wx.notify.addr@
+  domain: api.mch.weixin.qq.com
